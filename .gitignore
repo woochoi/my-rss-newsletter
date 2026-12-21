@@ -1,0 +1,20 @@
+# 편집기·OS가 만드는 파일
+.idea/
+.vscode/
+.DS_Store
+
+# 파이썬 실행·가상환경
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# 키와 웹훅 주소는 GitHub Secrets에만 둔다. 로컬에서 쓰는 .env도 올리지 않는다
+.env
+.env.*
+
+# 평일 재측정 스냅샷 (남의 글 제목이 들어 있어 저장소에는 올리지 않는다)
+measure/
+
+# 과제 안내 PDF (강의 자료라 저장소에 올리지 않는다)
+*.pdf

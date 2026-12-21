@@ -1,0 +1,8 @@
+# 참고 프로젝트(my-newsletter)와 같은 하한을 쓰고, 같은 메이저 버전 안에서만 올라가게 묶는다
+langgraph>=1.2,<2      # 다섯 노드를 잇는 그래프
+openai>=2.54,<3        # 선별, 작성, 검수에 쓰는 LLM 호출 (2단계부터 사용)
+pydantic>=2.14,<3      # LLM이 답할 형식 정하기 (2단계부터 사용)
+requests>=2.34,<3      # 피드와 원문 요청, Discord 전송
+feedparser>=6.0,<7     # RSS·Atom 피드 읽기
+trafilatura>=2.0,<3    # Hacker News 원문에서 본문만 뽑기
+python-dotenv>=1.0,<2  # 로컬에서 .env의 키를 읽기 (Actions에서는 Secrets를 쓰므로 .env가 없어도 동작)
