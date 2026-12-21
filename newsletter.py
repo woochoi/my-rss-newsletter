@@ -9,7 +9,7 @@
 
 환경 변수 (로컬에서는 같은 폴더의 .env에서 읽는다. .env는 저장소에 올리지 않는다)
 - OPENAI_API_KEY       (필수) 선별, 작성, 검수에 쓰는 OpenAI 키
-- DISCORD_WEBHOOK_URL  (선택) 브리핑을 보낼 Discord 웹훅 주소. 없으면 보내지 않고 카드 내용만 출력한다
+- DISCORD_WEBHOOK_URL  (선택) 브리핑을 보낼 Discord 웹훅 주소. 없으면 보내지 않고 보낼 화면(JSON)만 출력한다
 - DRY_RUN              (선택) "0"일 때만 실제로 보낸다. 없거나 다른 값이면 보내지 않는다
 
 실행: python newsletter.py            # 최근 24시간
